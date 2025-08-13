@@ -1,0 +1,8 @@
+Hello World
+Hello World
+Hello World
+Hello World
+Hello World
+Hello World
+[{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":501906,"nice":0,"sys":635406,"idle":3693562,"irq":101671}},{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":661781,"nice":0,"sys":238328,"idle":3930578,"irq":8453}},{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":650890,"nice":0,"sys":385656,"idle":3794140,"irq":4984}},{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":753609,"nice":0,"sys":302468,"idle":3774609,"irq":2890}}]
+[{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":504828,"nice":0,"sys":639734,"idle":3719734,"irq":102437}},{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":665640,"nice":0,"sys":239687,"idle":3958781,"irq":8578}},{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":655359,"nice":0,"sys":388031,"idle":3820718,"irq":4984}},{"model":"Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz","speed":2712,"times":{"user":758234,"nice":0,"sys":304375,"idle":3801500,"irq":2906}}]
